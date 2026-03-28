@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .alert{
+            background-color: red;
+            color: white;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="head">Welcome to My Website</h1>
+    <p>This is a simple paragraph on my website.</p>
+    <p>Don't hide that you are fat.</p>
+
+    <script>
+
+         let div = document.createElement("div");
+         div.id = "para"
+         div.className = "alert"
+         div.innerHTML = "<p>Don't hide that you are fat.</p>"
+         document.body.append(div)
+         let heading = document.getElementById("head")
+         heading.innerhtml = "Welcome to My Website, I am Fat" 
+         document.querySelector("header p").innerHTML = <b>Don't hide that you are fat.</b>
+
+    </script>
+</body>
+</html>
